@@ -1,4 +1,4 @@
-# Ressources à dispo pour la promo Conway
+# Cours & Ressources : Conway
 
 ## 1. Prérequis
 
