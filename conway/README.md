@@ -12,6 +12,7 @@
 | Windows 10 ou 11 | WKS01, le poste client | _À compléter_ | |
 | Debian | WEB01 et le serveur SIEM | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/debian-13.7.0-amd64-netinst.iso) | |
 | Pilotes VirtIO | Disque et réseau des VM Windows | _À compléter_ | |
+| OPNsense 26.7 | Pare-feu | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/OPNsense-26.7-dvd-amd64.iso) |
 
 ## 3. OPNsense
 
