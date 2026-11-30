@@ -9,10 +9,10 @@
 | Système | Rôle dans le lab | Lien de téléchargement | Remarque |
 |---|---|---|---|
 | Windows Server 2022 | DC01, le contrôleur de domaine | [Télécharger](https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x40c&culture=fr-fr&country=FR) | Version d'évaluation, en français |
-| Windows 10 ou 11 | WKS01, le poste client | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/Win10_2004_EnglishInternational_x64.iso) | |
-| Debian | WEB01 et le serveur SIEM | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/debian-13.7.0-amd64-netinst.iso) | |
-| Pilotes VirtIO | Disque et réseau des VM Windows | [Télécharger](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso) | |
-| OPNsense 26.7 | Pare-feu | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/OPNsense-26.7-dvd-amd64.iso) |
+| Windows 10 | WKS01, le poste client | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/Win10_2004_EnglishInternational_x64.iso) | Version évaluation, en anglais |
+| Debian | WEB01 et le serveur SIEM | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/debian-13.7.0-amd64-netinst.iso) | Linux Debian, noyau stable |
+| Pilotes VirtIO | Disque et réseau des VM Windows | [Télécharger](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso) | Pilotes pour les VM Windows |
+| OPNsense 26.7 | Pare-feu | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/OPNsense-26.7-dvd-amd64.iso) | Le pare-feu principal |
 
 ## 3. OPNsense
 
