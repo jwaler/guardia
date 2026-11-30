@@ -2,7 +2,7 @@
 
 ## 1. Prérequis
 
-- _À compléter_
+- Accès au serveur dédié Proxmox sur le cloud (Distribution des serveurs et MDP durant le cours)
 
 ## 2. Les ISO pour Proxmox
 
