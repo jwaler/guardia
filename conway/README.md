@@ -3,6 +3,7 @@
 ## 1. Prérequis
 
 - Accès au serveur dédié Proxmox sur le cloud (Distribution des serveurs et MDP durant le cours)
+- Un virtualiseur de type VMware / VirtualBox sur votre machine de travail, avec une Kali déjà opérationnelle
 
 ## 2. Les ISO pour Proxmox
 
