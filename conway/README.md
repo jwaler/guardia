@@ -14,22 +14,7 @@
 | Pilotes VirtIO | Disque et réseau des VM Windows | [Télécharger](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso) | Pilotes pour les VM Windows |
 | OPNsense 26.7 | Pare-feu | [Télécharger](https://cloud.oxifox.net/public.php/dav/files/WiY2NoEJHrBFCY3/OPNsense-26.7-dvd-amd64.iso) | Le pare-feu principal |
 
-## 3. OPNsense
+## 3. Cours et devoirs
 
-- _À compléter_
-
-## 4. Active Directory
-
-- _À compléter_
-
-## 4. DMZ
-
-- _À compléter_
-
-## 5. SIEM
-
-- _À compléter_
-
-## 6. Hardening
-
-- _À compléter_
+- Le condensé des cours sera disponible dans le dossier "séance" et disponible au format .html pour faciliter la lecture des animations et la navigation.
+- Les devoirs seront également listés dans le dossier "devoir' après chaque session.
