@@ -19,3 +19,11 @@
 
 - Le condensé des cours sera disponible dans le dossier "séances" et disponible au format .html pour faciliter la lecture des animations et la navigation.
 - Les devoirs seront également listés dans le dossier "devoirs' après chaque session.
+
+## 4. Templates
+
+- Vous trouverez tous les fichiers de templates (fichiers de configuration)
+
+## 5. Ressources
+
+- 
