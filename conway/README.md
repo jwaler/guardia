@@ -16,5 +16,5 @@
 
 ## 3. Cours et devoirs
 
-- Le condensé des cours sera disponible dans le dossier "séance" et disponible au format .html pour faciliter la lecture des animations et la navigation.
-- Les devoirs seront également listés dans le dossier "devoir' après chaque session.
+- Le condensé des cours sera disponible dans le dossier "séances" et disponible au format .html pour faciliter la lecture des animations et la navigation.
+- Les devoirs seront également listés dans le dossier "devoirs' après chaque session.
