@@ -27,4 +27,5 @@
 
 ## 5. Ressources
 
-- 
+- https://community-scripts.org/
+- https://download.proxmox.com/images/system/
