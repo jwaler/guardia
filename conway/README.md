@@ -24,8 +24,15 @@
 ## 4. Templates
 
 - Vous trouverez tous les fichiers de templates (fichiers de configuration)
+- Les scripts powershell de déploiement
 
-## 5. Ressources
+## 5. Tutoriels
+
+- Les tutoriels qui n'ont pas pu être complétés en cours
+
+## 6. Ressources
+
+### Dans "dossiers-jury" vous trouverez des exemples de dossier dont vous pourrez vous inspirer.
 
 ### Proxmox
 - https://community-scripts.org/
